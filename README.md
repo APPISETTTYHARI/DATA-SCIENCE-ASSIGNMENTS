@@ -98,7 +98,7 @@ Through this extensive codebase, I have mastered:
 ## 🔗 Connect & Support
 
 *   **GitHub Portfolio:** [github.com/APPISETTYHARI](https://github.com/APPISETTYHARI)
-*   **LinkedIn Profile:** [linkedin.com/in/appisetty-hari-2a9009229](https://linkedin.com/in/appisetty-hari-2a9009229)
+*   **LinkedIn Profile:** [linkedin.com/in/appisettyhari](https://linkedin.com/in/appisettyhari)
 *   **Email:** [ajay6301311964hari@gmail.com](mailto:ajay6301311964hari@gmail.com)
 
 ---
